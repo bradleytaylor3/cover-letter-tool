@@ -1,0 +1,7 @@
+Paste an example cover letter of yours here (one whose tone, structure, and
+phrasing you want future letters to match). This file is not parsed by the
+script -- it's read by Claude as a style reference when drafting the body
+text for a new letter after you run `cover_letter.py new`.
+
+Copy this file to example_cover_letter.txt and replace this placeholder
+text with your real example before your first run.

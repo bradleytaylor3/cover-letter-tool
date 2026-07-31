@@ -1,0 +1,7 @@
+profile.json
+projects.json
+example_cover_letter.txt
+voice_sample.txt
+
+__pycache__/
+*.pyc

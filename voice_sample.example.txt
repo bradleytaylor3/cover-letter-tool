@@ -1,0 +1,22 @@
+Unedited, off-the-cuff answers in your own words. Not a source of facts to
+copy verbatim -- read for tone, sentence rhythm, and how you actually talk
+about your work. Pair with example_cover_letter.txt (structure/formality)
+when drafting so the letter is both well-formed and sounds like you, not
+like a generic AI draft.
+
+Copy this file to voice_sample.txt and answer a few of the prompts below
+like you're talking to a coworker, not writing a letter. A paragraph or two
+per prompt is plenty -- don't worry about polish, structure, or transitions.
+
+## A project I'm proud of
+(what it does and why you built it, like you're explaining it to a friend)
+
+## A technical problem I solved
+(what was annoying about it, how you figured it out)
+
+## Why I like this work
+(what actually keeps you interested in engineering, day to day)
+
+## My working style
+(are you the "ship it and iterate" type, the "think it through first" type,
+etc.)

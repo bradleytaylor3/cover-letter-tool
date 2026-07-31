@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Example Project",
+    "description": "A short description of what this project does, what you built, and why it's notable. This is what gets referenced when a job description matches its tags.",
+    "tags": ["python", "cli", "automation"],
+    "repo_url": "https://github.com/you/example-project"
+  }
+]
